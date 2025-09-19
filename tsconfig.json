@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    /* File Layout */
+    "rootDir": "./src",              // folder source
+    "outDir": "./dist",              // hasil build
+
+    /* Environment Settings */
+    "target": "ES2020",              // sesuai Node.js 18/20
+    "module": "NodeNext",            // Node.js default (atau "NodeNext" kalau full ESM)
+    "lib": ["ES2020"],               // fitur bawaan ES2020
+    "types": ["node"],               // support type bawaan Node.js
+
+    /* Other Outputs */
+    "sourceMap": true,               // biar debugging gampang
+    "declaration": true,             // generate .d.ts
+    "declarationMap": true,
+
+    /* Stricter Typechecking Options */
+    "strict": true,                  // aktifkan semua strict mode
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+
+    /* Recommended Options */
+    "skipLibCheck": true,            // biar build lebih cepat
+    "esModuleInterop": true,         // supaya import library JS lebih gampang
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src"],
+  "exclude": ["node_modules", "dist"]
+}
